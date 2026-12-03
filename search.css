@@ -1,0 +1,9 @@
+#so{position:fixed;inset:0;background:rgba(7,9,13,.7);backdrop-filter:blur(4px);z-index:50;display:flex;justify-content:center;padding:12vh 16px}
+#so[hidden]{display:none}
+.sbox{width:100%;max-width:560px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;align-self:flex-start;box-shadow:0 0 40px rgba(36,107,255,.2)}
+.sbox input{width:100%;margin-bottom:8px}
+#sr{max-height:50vh;overflow:auto}
+#sr a{display:flex;gap:10px;align-items:center;padding:10px;border-radius:8px;color:var(--text);text-decoration:none}
+#sr a:hover,#sr a:focus{background:var(--card2)}
+#sr small{color:var(--muted)}
+kbd{font:12px system-ui;border:1px solid var(--line);border-radius:4px;padding:0 5px;color:var(--muted)}

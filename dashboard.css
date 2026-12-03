@@ -1,0 +1,4 @@
+.hello{margin-bottom:20px}.hello h2{font-size:26px}.hello .sub{color:var(--muted)}
+.clock{font-variant-numeric:tabular-nums}
+.quick{display:flex;gap:8px;flex-wrap:wrap}
+.stub{border:1px dashed var(--line);border-radius:12px;padding:32px;text-align:center;color:var(--muted)}

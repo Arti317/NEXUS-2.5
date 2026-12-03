@@ -1,0 +1,5 @@
+.item .t{overflow-wrap:anywhere}
+.item details{margin-top:4px}
+.item summary{cursor:pointer;color:var(--muted);font-size:12px;width:fit-content}
+.item summary:hover{color:var(--text)}
+.item .desc{max-height:120px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted);font-size:13px;margin-top:4px;padding-left:2px}
